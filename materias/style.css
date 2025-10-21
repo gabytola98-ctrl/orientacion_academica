@@ -1,0 +1,67 @@
+
+/* Contenedor grid para las materias con 4 columnas */
+main.grid-materias {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    padding: 30px 40px;
+}
+
+/* Cada tarjeta de materia */
+a.materia {
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 8px 18px rgba(0,0,0,0.1);
+    text-decoration: none;
+    color: #34495e;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+a.materia:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+
+/* Imagen en la tarjeta: tamaño fijo y cubre el contenedor */
+a.materia img {
+    width: 100%;
+    height: 180px; /* Ajusta este valor según convenga */
+    object-fit: cover;
+    border-bottom: 3px solid #e67e22;
+}
+
+/* Título de la materia */
+a.materia h2 {
+    padding: 15px 10px;
+    font-size: 1.3rem;
+    font-weight: 700;
+    text-align: center;
+}
+
+/* Footer */
+footer {
+    background-color: #34495e;
+    color: white;
+    text-align: center;
+    padding: 18px 20px;
+    font-size: 0.9rem;
+    margin-top: 40px;
+}
+
+/* Responsivo para pantallas más pequeñas */
+@media (max-width: 1024px) {
+    main.grid-materias {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 20px;
+    }
+}
+
+@media (max-width: 600px) {
+    main.grid-materias {
+        grid-template-columns: 1fr;
+        padding: 10px;
+    }
+}

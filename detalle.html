@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Detalle de Materia</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="brand">Orientación escolar 6º Secundaria</div>
+    <div class="menu">
+      <a href="portal.html">Inicio</a>
+      <a href="#" id="btn-contactos" data-from="detalle">Contactos</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <article id="detalle" class="detalle">
+      <div class="detalle-header">
+        <img id="foto" alt="Profesor">
+        <div>
+          <h2 id="nombre"></h2>
+          <div class="rating">
+            <div class="stars" id="stars"></div>
+            <span id="promedio"></span>
+          </div>
+          <div style="margin-top:8px;">
+            <span class="badge" id="docente"></span>
+            <span class="badge" id="horario"></span>
+            <span class="badge" id="dia"></span>
+          </div>
+        </div>
+      </div>
+      <div class="detalle-body">
+        <div id="descripcion"></div>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Departamento de Orientación y Bienestar Escolar</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
